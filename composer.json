@@ -1,0 +1,21 @@
+{
+    "name": "andre/proyecto-practica",
+    "description": "Sistema de tickets para Pagina SSR Nontuela",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.10",
+        "phpoffice/phpspreadsheet": "^4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Andre\\ProyectoPractica\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ivan Villalon",
+            "email": "andres2021.k@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}

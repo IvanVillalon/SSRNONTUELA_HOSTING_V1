@@ -1,0 +1,215 @@
+.body,html{
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.datos_tickets{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 600px;
+    padding-bottom: 25px;
+    position: relative;
+    top: 50px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    height: 100%;
+}
+.container3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    height: 100%;
+}
+.container4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+.container5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-left: 60px;
+    top: 80px;
+    height: 600px;
+    padding-top: 20px;
+    margin-top: 30px;
+    position: fixed;
+
+}
+.container2 {
+    display:flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 500px;
+    margin-left: 50px;
+    top: 55px; /*Espacio entre navbar y container*/
+    padding-top: 20px; /*Espacio interno*/
+    margin-top: 30px;
+    position: fixed;
+}
+.container6{
+     max-width: 1200px;
+    width: 100%;
+    margin: 120px auto 50px auto; /* margen superior por la navbar y separación inferior */
+    padding: 20px;
+    border-radius: 10px;
+    height:100%;
+}
+.container_user{
+    display:flex;
+    width:80%;
+    height:600px;
+     margin: 100px auto 5px auto;
+    background-color:white;
+    padding:5px;
+    
+
+}
+
+.login-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:90%;
+    height:80%;
+}
+.login_container2{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:90%;
+    height:80px;
+}
+
+.user {
+    width: 100%;
+    flex: 2;
+    position: relative;
+    text-align: center;
+}
+
+.detalle-solicitud {
+    flex: 1;
+    height: 250px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.cambio{
+    flex: 1;
+    height: 250px;
+    border-radius: 15px;
+    font-size: 10px;
+}
+
+.usuarios2{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 70%;
+    height: 700px;
+    overflow-x: hidden;
+    overflow-y:hidden;
+    position: relative;
+    top: 20px;
+}
+.indicador {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+.activo {
+    background-color: #28a745; /* verde */
+}
+.corte-tramite {
+    background-color: #F0F01F; /* amarillo */
+}
+.cortado {
+    background-color: #dc3545; /* rojo */
+}
+
+.tabla-scroll{
+    
+  width: 100%;
+  height: 90vh;
+  font-size: 12px;
+  border-radius: 15px;
+  justify-content: center;
+  align-items: center;
+  
+  overflow-x: hidden;
+  margin-bottom: 0;
+}
+.table.table-striped{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+
+}
+/* Hace que la tabla respete el ancho definido */
+.tabla-fija {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Ajuste de inputs de filtro */
+.filtro {
+    width: 90%;
+    height: 18px;
+    font-size: 10px;
+    padding: 2px;
+    margin-top: 2px;
+}
+
+/* Evita que el texto rompa la tabla */
+.tabla-fija td, 
+.tabla-fija th {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tabla-scroll thead th{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.boton1{
+    width: 20px;
+}
+.ver-detalle,
+.boton2{
+    font-size: 10px;
+}
+.btnEnviar{
+    width: 20px !important;
+}

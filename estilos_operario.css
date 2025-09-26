@@ -1,0 +1,107 @@
+
+@media (max-width: 578px) {
+  body{
+   
+    background-color: rgb(127, 129, 146);
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* para que el contenido fluya hacia abajo */
+     /* permitir scroll vertical */
+
+        
+        
+    }
+  
+     .footer{
+        width: 100%;
+        max-width: 100%;
+        height: 8%;
+        position: fixed;
+        bottom: 0;
+        padding: 10px 5px;
+        text-align: center;
+        flex-wrap:wrap ;
+        font-size: 10px;
+        z-index: 100;
+    }
+    .container2 {
+  width: 100%;
+  height: 10%;
+  background-color: #45476a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+    .container{
+        position: fixed;
+    }
+    .Ticket_en_manejo{
+        margin-top: 5px;
+        margin-bottom: 2px;
+        padding: 5px;
+        background-color: rgb(126, 95, 57);
+        width: 100%;
+        height: 30% !important;
+        border-radius: 15px;
+    }
+  
+ 
+   .operario {
+  width: 90%;
+  margin: 0 auto;
+ 
+    }
+    .fila-doble {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.tickets,
+.Ticket_en_manejo {
+  width: 100% !important;
+  height: 250px;
+  background-color: #e0f0ff;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+}
+
+/* Estadísticas abajo */
+.estadisticas {
+    height: 10%;
+    position: unset;
+  background-color: #733a3a !important;
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: center;
+  border-radius: 5px;
+}
+.tabla-scroll{
+  
+  width: 100%;
+  height: 90%;
+  max-height:350px;
+  font-size: 8.5px;
+  border-radius: 15px;
+  justify-content: center;
+  align-items: center;
+  position:sticky;
+  overflow-x: hidden;
+  margin-bottom: 0;
+
+}
+.table.table-striped{
+  width: 100%;
+}
+.table thead th{
+  position:sticky; /*Posicion fija para el encabezado de la tabla*/
+  top: 0;
+  z-index: 2;
+}
+
+
+}
