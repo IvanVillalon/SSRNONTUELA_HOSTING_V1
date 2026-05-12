@@ -4,7 +4,7 @@ require 'conexion.php';
 if (isset($_FILES['archivo_csv']) && $_FILES['archivo_csv']['error'] === UPLOAD_ERR_OK) {
     $archivo_temporal = $_FILES['archivo_csv']['tmp_name'];
     $csv = fopen($archivo_temporal, 'r');
-    $delimitador = ';'; // Cambia a ';' si tu archivo usa punto y coma
+    $delimitador = ';'; 
 
     $log_mensajes = [];
 
@@ -12,7 +12,7 @@ if (isset($_FILES['archivo_csv']) && $_FILES['archivo_csv']['error'] === UPLOAD_
 
     while (($datos = fgetcsv($csv, 1000, $delimitador)) !== FALSE) {
         if (count($datos) < 4) {
-            continue; // Ignora filas incompletas
+            continue; // Ignora filas incompleta
         }
 
         $nombre = trim($datos[0]);

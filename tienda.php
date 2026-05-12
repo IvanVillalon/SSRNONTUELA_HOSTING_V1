@@ -51,14 +51,14 @@ $activo = true;
 <style>
     body {
             background-image: url('phill-brown-NdIJVOuFNNI-unsplash.jpg');
-            background-size: cover;         /* Ajusta la imagen al tamaño de la pantalla */
-            background-repeat: no-repeat;   /* Evita que se repita */
-            background-position: center;    /* Centra la imagen */
+            background-size: cover;         
+            background-repeat: no-repeat;   
+            background-position: center;    
         }
         h4{
             color: #fff;
         }
-      /* Cada sección dentro del flex */
+      
     .flex-container > section {
       background-color: rgba(255, 255, 255, 0.95);
       border-radius: 10px;
@@ -81,7 +81,7 @@ $activo = true;
     min-width: 300px; /* evita que se achiquen demasiado */
 }
 
-    /* Títulos */
+
     .flex-container h4 {
       margin-bottom: 1rem;
     }
@@ -533,7 +533,7 @@ $seccion = $_GET['seccion'] ?? 'inicio';
 if ($seccion == 'cambio_contraseña') {
 
 
-// Asumiendo que ya tienes la conexión a la base de datos
+
 
 $seccion = 'cambio_contraseña';
 $resultado = null;
@@ -609,7 +609,7 @@ if (!empty($_GET['rut_cliente']) || $ver_todos) {
 
 <?php
 }if ($seccion == 'actualizar_datos') {
-    // Asegúrate de que la sesión está iniciada
+    
     
     ?>
 
