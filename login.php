@@ -1,4 +1,5 @@
 <?php
+session_name("USUARIO_SESSION");
 session_start();
 require_once __DIR__ . '/admin/conexion.php'; // Ajusta ruta si es necesario
 ?>
@@ -188,14 +189,23 @@ require_once __DIR__ . '/admin/conexion.php'; // Ajusta ruta si es necesario
   </style>
 </head>
 <body>
-
-
+  <!-- 🔥 ALERTA DE ERROR -->
+<?php if (isset($_SESSION['error'])): ?>
+<script>
+    alert("<?= addslashes($_SESSION['error']); ?>");
+    document.addEventListener("DOMContentLoaded", function() {
+        document.getElementById("loginForm").style.display = "block";
+    });
+</script>
+<?php unset($_SESSION['error']); endif; ?>
+<!-- FIN ALERTA -->
   <header class="header">
     <h3>APR NONTUELA</h3>
     <button class="btn btn-light btn-login" onclick="toggleLogin()">Login</button>
   </header>
 
   <main class="container">
+    
 
     <div class="flex-container">
 

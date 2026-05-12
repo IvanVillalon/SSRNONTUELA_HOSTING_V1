@@ -5,6 +5,7 @@ date_default_timezone_set('America/Santiago');
 require_once __DIR__ . '/admin/conexion.php';
 
 require_once 'validar_sesion.php';
+
 verificarInactividad();
 if (!isset($_SESSION['usuario']) || ($_SESSION['rol'] !== 'socio' && $_SESSION['rol'] !== 'usuario')) {
     // Sin permiso para acceder a esta página
@@ -257,7 +258,7 @@ $seccion = $_GET['seccion'] ?? 'inicio';
  if ($seccion == 'inicio') {
         ?>
         <div class="container d-flex flex-column justify-content-center align-items-center" style="min-height: 70vh; text-align:center; align-items:center; ">
-        <h1 class="display-4 mb-3" id="titulo-bienvenida" style="font-size: 20px;">¡Bienvenido a APR Nontuela!  <?php echo htmlspecialchars($_SESSION['nombre']) . '<br>'.'N°Socio(' . htmlspecialchars($_SESSION['n_socio']) .')'?></h1>
+        <h1 class="display-4 mb-3" id="titulo-bienvenida" style="font-size: 20px;">¡Bienvenido a APR Nontuela!  <?php echo htmlspecialchars($_SESSION['nombre']) . '<br>'.'N° Socio (' . htmlspecialchars($_SESSION['n_socio']) .')'?></h1>
     
   <main class="container">
 
@@ -366,6 +367,7 @@ $seccion = $_GET['seccion'] ?? 'inicio';
             }
             }
         </script>
+      
 <?php
     } elseif ($seccion == 'solicitar_arranque') {
         ?>
@@ -423,7 +425,7 @@ $seccion = $_GET['seccion'] ?? 'inicio';
     </form>
   </div>
 </div>
-FALTA VALIDAR CON SSR-->
+
 
 
         <?php
@@ -440,7 +442,7 @@ FALTA VALIDAR CON SSR-->
     
 ?>
 
-   <div class="caja-reparacion">
+  <div class="caja-reparacion">
     <!-- Columna izquierda: Formulario -->
     <div class="login-container">
         <h3 class="titulo-animado mb-4 text-center">Generar Ticket</h3>
@@ -508,7 +510,7 @@ FALTA VALIDAR CON SSR-->
     </div>
 
    </div>
-
+</div>
 
 
 <script>

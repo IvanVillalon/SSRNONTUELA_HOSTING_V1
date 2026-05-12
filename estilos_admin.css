@@ -48,16 +48,28 @@
 }
 .container5{
     display: flex;
+    background-color: white;
     align-items: center;
     justify-content: center;
     width: 100%;
-    margin-left: 60px;
-    top: 80px;
-    height: 600px;
-    padding-top: 20px;
-    margin-top: 30px;
+    top: 10%;
+    height: 80%;
+    padding-top: 5px;
+    margin-top: 10px;
     position: fixed;
 
+}
+.container_solicitud{
+    display:flex;
+    gap: 30px; /* Espacio entre los elementos */
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 500px;
+    top: 55px; /*Espacio entre navbar y container*/
+    padding-top: 20px; /*Espacio interno*/
+    margin-top: 30px;
+    position: relative;
 }
 .container2 {
     display:flex;
@@ -127,17 +139,30 @@
 }
 
 .usuarios2{
-     display: flex;
+    display: flex;
+    background-color: #28a745;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
+    height: 100%;
     width: 70%;
-    height: 700px;
     overflow-x: hidden;
     overflow-y:hidden;
     position: relative;
-    top: 20px;
+}
+.solicitud{
+    display: flex;
+    background-color: #F0F01F;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+    width: 70%;
+    overflow-x: hidden;
+    overflow-y:hidden;
+    position: relative;
 }
 .indicador {
     width: 15px;

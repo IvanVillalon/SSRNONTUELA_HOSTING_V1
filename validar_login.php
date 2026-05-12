@@ -51,6 +51,7 @@ while ($fila = mysqli_fetch_assoc($resultado)) {
     // Guardar usuario solo una vez
     if (!$usuario) {
         $usuario = $fila;
+       
 
         if (!password_verify($password, $usuario['password'])) {
             $_SESSION['error'] = "Contraseña incorrecta.";
@@ -96,10 +97,9 @@ if ($usuario) {
     header("Location: tienda.php");
     exit();
 } else {
-    $_SESSION['error'] = "Usuario no encontrado.";
+    $_SESSION['error'] = "Rut invalido";
+    session_write_close(); // guarda datos antes de redirigir
     header("Location: login.php");
-    session_unset();
-    session_destroy();
     exit();
 }
 

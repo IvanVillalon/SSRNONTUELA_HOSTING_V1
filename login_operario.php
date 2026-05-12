@@ -182,7 +182,7 @@ if (isset($_SESSION['error'])): ?>
 endif;
 ?><h2>Iniciar Sesión</h2>
 
-  <form action="/validar_login_admin.php" method="post" autocomplete="off">
+  <form action="validar_login_admin.php" method="post" autocomplete="off">
   <label for="usuario">Rut Operario:</label>
   <input type="text" id="rut" name="rut" required autofocus>
 

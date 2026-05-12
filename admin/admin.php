@@ -123,7 +123,6 @@ if ($seccion == 'tickets'){
     ?>
 <div class="container">
   <div class="datos_tickets">
-    Tickets Historial
     <div class="tabla-scroll">
       <table class="table table-striped">
         <thead>
@@ -318,8 +317,8 @@ if ($seccion == 'solicitudes'){
     
     ?>
     
-   <div class="container5">
-    <div class="usuarios2">
+   <div class="container_solicitud">
+    <div class="solicitud">
         <div class="tabla-scroll">
             <table class="table table-striped">
                 <thead>
