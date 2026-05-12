@@ -1,16 +1,16 @@
 <?php
 require_once __DIR__ . '/admin/conexion.php';
 
-function verificarInactividad() { // por defecto: 10 minutos
+function verificarInactividad() { 
    $tiempo_max_inactivo = 400;
 
-    // Verificar que el usuario esté logueado
+    // Verificar que el usuario iniico sesion
     if (!isset($_SESSION['id'])) {
         header("Location: login.php");
         exit();
     }
 
-    // Verificar si hay registro de último acceso
+    // Verificar si hay registro de ultimo acceso
     if (isset($_SESSION['ultimo_acceso'])) {
         $inactividad = time() - $_SESSION['ultimo_acceso'];
 
